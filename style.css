@@ -14,7 +14,6 @@ body {
 .hero {
   position: relative;
   height: 100vh;
-  background: url('https://i.imgur.com/W8JwQXU.jpg') center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -102,3 +101,4 @@ footer {
   font-size: 0.9rem;
   color: #aaa;
 }
+
